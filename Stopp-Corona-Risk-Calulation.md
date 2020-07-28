@@ -66,6 +66,7 @@ If the sum of all risks, as calculated by the Google/Apple framework, are above 
 # RED and YELLOW exposures
 
 Exposures to people which have a diagnosis of COVID-19 infection are considered RED.
+
 Exposures to people which are potentially COVID-19 positive due to a symptom questionnaire are considered YELLOW.
 
 # Quarantine
