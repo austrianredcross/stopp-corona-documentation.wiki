@@ -8,5 +8,5 @@ This wiki contains information related to
 # Frontend documentation
 
 * [[Key matching process]]
-
+* [[Stopp Corona Risk Calculation]]
 
